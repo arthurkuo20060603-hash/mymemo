@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <title>新增備忘錄</title>
+</head>
+<body>
+    <h1>新增備忘錄</h1>
+    <form method="POST">
+        <label>標題：</label><br>
+        <input type="text" name="title" required><br><br>
+        <label>內容：</label><br>
+        <textarea name="content" rows="5" cols="30" required></textarea><br><br>
+        <button type="submit">儲存</button>
+    </form>
+    <a href="{{ url_for('index') }}">返回</a>
+</body>
+</html>
